@@ -1,10 +1,20 @@
-# Iso Combat (prototype v10)
+# Iso Combat (prototype v11)
 
 Brutal and silly real-time isometric arena combat. It is one self-contained file, `index.html` (about 2.3 MB, most of it embedded sound samples), and works offline.
 It is built from `src/` with `npm run build` (esbuild bundles three.js r170 together with the embedded Bungee font).
 
 ## Play
 https://gustavgrenas.github.io/iso-combat/ — works offline too: `index.html` is the whole game.
+
+## What's new in v11: see the melee, feel the hits
+
+- **Close-combat zoom**: the camera moves in fast when enemies get close, holds, and eases out again. Enemies must come within 4.5 m (2.8 m for the tightest framing) to zoom in and move beyond 6 m (4 m) to zoom out, so it never pumps. Phones go up to 1.65×, desktop up to 1.35×. Pause menu: *Zoom: Dynamisk / Nära / Översikt* (saved in the browser).
+- **Edge arrows** point to enemies off screen (orange), bosses (red with **!**) and health packs (green cross).
+- **Hit feel**: a red arc shows where a hit came from, heavy hits freeze the picture for 35–55 ms, and Android phones vibrate (iPhone browsers have no vibration).
+- **Weapon switching**: an empty weapon switches by itself, to the axe if an enemy is close, otherwise to the crossbow. On touch, swipe the weapon name or press and hold it for a thumb wheel with all seven weapons.
+- **Abilities**: after each wave, pick 1 of 3 cards (tap, click, 1/2/3, arrows + Enter, or gamepad). Ten abilities, most of them in several levels; they last for the run and are listed in the pause menu.
+- **Stronger kick**: enemies slam into walls, into barrels and over the edge for bonus points. Barrels roll when kicked and explode on contact, and chained barrels score more.
+- **Ölandsgården**: kick hay bales over enemies (or set them on fire), kick milk churns, slam the farm gates, and kick or shoot the beehives.
 
 ## What's new in v10: plays on phones and tablets
 
@@ -16,7 +26,7 @@ Open the page on an iPhone, iPad or Android phone. The touch controls appear by 
 | Right half, drag | Aim 360° and attack for as long as you hold |
 | **SKJUT** (or tap / hold on the right half) | Attack; aim assist turns you toward the nearest visible enemy |
 | **HOPPA** · **RULLA** · **SPARK** | Jump (hold = higher) · dodge roll · kick, with cooldown rings on roll and kick |
-| **‹ weapon ›** | Previous / next weapon; tap the name to pick from all seven |
+| **‹ weapon ›** | Previous / next weapon; swipe the name for the same, hold it for the weapon wheel, tap it for the full list |
 | **II** (top right) | Pause: volume, aim assist (*Sikthjälp*), fullscreen, change map |
 
 - **Landscape and portrait** both work, also when you rotate mid-game. The camera is framed for each, and the HUD and menus keep clear of notches and the home bar.
