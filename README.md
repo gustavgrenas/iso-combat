@@ -1,10 +1,28 @@
-# Iso Combat (prototype v9)
+# Iso Combat (prototype v10)
 
 Brutal and silly real-time isometric arena combat. It is one self-contained file, `index.html` (about 2.3 MB, most of it embedded sound samples), and works offline.
 It is built from `src/` with `npm run build` (esbuild bundles three.js r170 together with the embedded Bungee font).
 
 ## Play
 https://gustavgrenas.github.io/iso-combat/ — works offline too: `index.html` is the whole game.
+
+## What's new in v10: plays on phones and tablets
+
+Open the page on an iPhone, iPad or Android phone. The touch controls appear by themselves and disappear again as soon as you use a keyboard, mouse or gamepad.
+
+| Touch | Action |
+|---|---|
+| Left half of the screen | Floating analog stick: run (it appears where your thumb lands) |
+| Right half, drag | Aim 360° and attack for as long as you hold |
+| **SKJUT** (or tap / hold on the right half) | Attack; aim assist turns you toward the nearest visible enemy |
+| **HOPPA** · **RULLA** · **SPARK** | Jump (hold = higher) · dodge roll · kick, with cooldown rings on roll and kick |
+| **‹ weapon ›** | Previous / next weapon; tap the name to pick from all seven |
+| **II** (top right) | Pause: volume, aim assist (*Sikthjälp*), fullscreen, change map |
+
+- **Landscape and portrait** both work, also when you rotate mid-game. The camera is framed for each, and the HUD and menus keep clear of notches and the home bar.
+- **Fullscreen** button on the start screen and in the pause menu where the browser supports it (Android Chrome, iPad). iPhone Safari has no fullscreen for web pages: use *Share → Add to Home Screen*.
+- **Phone graphics profile:** pixel ratio max 1.5, smaller shadow map updated every other frame, fewer particles and debris, max 18 simultaneous sounds, half-rate rendering on 120 Hz screens, and automatic lower resolution if the frame rate drops. Desktop graphics are unchanged.
+- **Sound** starts on the first tap. iOS/Safari older than 18.4 cannot decode Ogg Opus and gets the built-in synthesized sounds.
 
 ## What's new in v9: real sound, health packs, auto-aim, distinct maps
 
